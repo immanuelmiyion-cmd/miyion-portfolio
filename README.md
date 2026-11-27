@@ -1,23 +1,21 @@
-# Personal Portfolio Website
+# Miyion Sadera Immanuel — Engineering Portfolio
 
-A responsive, single-page portfolio website for Miyion Sadera Immanuel.
+## Publish with GitHub Pages
+1. Extract this ZIP.
+2. Upload the contents of this folder to the root of your `miyion-portfolio` GitHub repository, replacing the existing `index.html`, `style.css`, and `script.js`.
+3. Upload `Miyion_Sadera_Immanuel_CV.pdf` to the same root.
+4. Commit the changes to the `main` branch.
+5. GitHub Pages should automatically redeploy from `main` / (root).
 
-## Files
-- `index.html` — page content and structure
+## Included files
+- `index.html` — portfolio page
 - `style.css` — responsive styling
 - `script.js` — mobile navigation and current year
+- `Miyion_Sadera_Immanuel_CV.pdf` — downloadable CV
 
-## Preview locally
-1. Extract the ZIP file.
-2. Open `index.html` in a modern browser.
-3. Internet access is required for the Google Fonts; the site otherwise works as a static website.
+## Accuracy note
+Project entries are described as practical development/learning work, not commercial deployments. Review all CV details before sharing. Add a phone number only if you want it public.
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` in `index.html` with your real professional email address.
-2. Replace the LinkedIn placeholder with your actual profile URL.
-3. Review the experience dates and descriptions for accuracy.
-4. Add genuine project photographs, GitHub links, and project evidence as you build them.
-5. Only publish personal contact information you are comfortable making public.
 
-## Hosting
-This is a static website and can be hosted on GitHub Pages, Netlify, or another static web host. No database or backend is required for this version.
+## Updated project section
+The Projects section now separates CISMIC workplace exposure from personal STM32, nRF24L01, ICM42688P and networking practice. The descriptions are intentionally written to avoid implying commercial deployment, completed product status, or certifications.
